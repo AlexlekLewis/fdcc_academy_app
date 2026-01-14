@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FDCC Player Profile</title>
+<!-- Fonts and Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Script -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#7a1f3d", // Maroon
+                        "primary-light": "#96324d",
+                        "accent-gold": "#D4AF37",
+                        "accent-gold-light": "#FFD700",
+                        "background-light": "#ffffff",
+                        "background-dark": "#1a1a1a", // Slightly darker for dark mode
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#231a1c",
+                        "text-main": "#171214",
+                        "text-sub": "#836771",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    boxShadow: {
+                        'soft': '0 1px 3px rgba(122, 31, 61, 0.08)',
+                        'floating': '0 4px 20px rgba(0, 0, 0, 0.08)',
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "2xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        /* Hide scrollbar for clean look in tabs */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-text-main dark:text-white transition-colors duration-200">
+<div class="relative flex min-h-screen w-full flex-col overflow-hidden pb-24">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 flex items-center justify-between bg-white/90 dark:bg-background-dark/90 backdrop-blur-md px-4 py-3 border-b border-gray-100 dark:border-gray-800">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-primary dark:text-white" style="font-size: 24px;">arrow_back</span>
+</button>
+<h2 class="text-lg font-bold text-text-main dark:text-white">Player Profile</h2>
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-primary dark:text-white" style="font-size: 24px;">more_horiz</span>
+</button>
+</header>
+<!-- Profile Header -->
+<section class="flex flex-col items-center pt-6 pb-2 px-4">
+<div class="relative mb-4 group">
+<!-- Avatar Ring -->
+<div class="absolute -inset-1 rounded-full bg-gradient-to-tr from-accent-gold to-primary opacity-70 blur-sm group-hover:opacity-100 transition-opacity"></div>
+<div class="relative h-32 w-32 rounded-full border-4 border-white dark:border-background-dark overflow-hidden shadow-lg bg-gray-200">
+<img alt="James Wilson Cricket Player Portrait" class="h-full w-full object-cover" data-alt="Close up portrait of a young male athlete looking confident" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaqC2Rzf7_Xn15Y8T9bL-nbfYZB1JKGFvv1km3omTtc8bMK3xgmIHAJqJidOIomB5mKyloRhGLMrK8aeNoWg-GwXZ6fim7nyQURP7DPfuryrXtwjsuVzJ0yECBkXg-flp1a2CBai7x5AJSu5_jIIINMLlw2gkjB6KquErSBWVtqmII7Gi4rRF9rR_3if52SqOple7n_bGj8OOE-NESsBCt8jFZJeq0jmaf3KZQXu8IMgRXconoQTbG0XQGI-DhktwV83SGaiSSaGo"/>
+</div>
+<!-- Tier Badge -->
+<div class="absolute -bottom-2 -right-2 bg-gradient-to-r from-accent-gold to-accent-gold-light text-primary-darker text-xs font-bold px-3 py-1 rounded-full shadow-md border-2 border-white dark:border-background-dark flex items-center gap-1">
+<span class="material-symbols-outlined" style="font-size: 14px; font-variation-settings: 'FILL' 1;">emoji_events</span>
+<span class="text-[#5c4002]">Gold Tier</span>
+</div>
+</div>
+<h1 class="text-2xl font-extrabold tracking-tight text-gray-900 dark:text-white mb-1">James Wilson</h1>
+<p class="text-text-sub dark:text-gray-400 text-sm font-medium mb-1">U17 Squad • Top Order Bat</p>
+</section>
+<!-- Tabs -->
+<div class="sticky top-[60px] z-40 bg-background-light dark:bg-background-dark pt-2">
+<div class="flex border-b border-gray-200 dark:border-gray-800 px-4 justify-between gap-4 overflow-x-auto no-scrollbar">
+<button class="flex-1 pb-3 pt-2 text-center text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-primary transition-colors border-b-[3px] border-transparent">
+                    Overview
+                </button>
+<button class="flex-1 pb-3 pt-2 text-center text-sm font-bold text-primary dark:text-white border-b-[3px] border-primary">
+                    Skills
+                </button>
+<button class="flex-1 pb-3 pt-2 text-center text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-primary transition-colors border-b-[3px] border-transparent">
+                    History
+                </button>
+</div>
+</div>
+<!-- Main Content Area: Skills -->
+<main class="flex flex-col gap-5 px-4 py-6">
+<!-- Batting Card -->
+<div class="bg-white dark:bg-surface-dark rounded-xl p-5 shadow-soft border border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 text-primary dark:text-primary-light">
+<span class="material-symbols-outlined">sports_cricket</span>
+</div>
+<div>
+<h3 class="font-bold text-gray-900 dark:text-white leading-tight">Batting</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400">Last assessed: Oct 12</p>
+</div>
+</div>
+<span class="text-2xl font-mono font-bold text-primary dark:text-primary-light">8.5</span>
+</div>
+<div class="space-y-4">
+<!-- Sub-skill 1 -->
+<div class="space-y-1.5">
+<div class="flex justify-between text-sm">
+<span class="font-medium text-gray-700 dark:text-gray-300">Technique</span>
+<span class="font-mono text-xs text-gray-500">8.5/10</span>
+</div>
+<div class="h-2 w-full rounded-full bg-gray-100 dark:bg-gray-700 overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 85%"></div>
+</div>
+</div>
+<!-- Sub-skill 2 -->
+<div class="space-y-1.5">
+<div class="flex justify-between text-sm">
+<span class="font-medium text-gray-700 dark:text-gray-300">Power</span>
+<span class="font-mono text-xs text-gray-500">7.0/10</span>
+</div>
+<div class="h-2 w-full rounded-full bg-gray-100 dark:bg-gray-700 overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 70%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bowling Card -->
+<div class="bg-white dark:bg-surface-dark rounded-xl p-5 shadow-soft border border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-orange-50 text-orange-600 dark:bg-orange-900/20 dark:text-orange-400">
+<span class="material-symbols-outlined">sports_baseball</span>
+</div>
+<div>
+<h3 class="font-bold text-gray-900 dark:text-white leading-tight">Bowling</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400">Part-time spin</p>
+</div>
+</div>
+<span class="text-2xl font-mono font-bold text-orange-600 dark:text-orange-400">6.2</span>
+</div>
+<div class="space-y-4">
+<div class="space-y-1.5">
+<div class="flex justify-between text-sm">
+<span class="font-medium text-gray-700 dark:text-gray-300">Accuracy</span>
+<span class="font-mono text-xs text-gray-500">6.2/10</span>
+</div>
+<div class="h-2 w-full rounded-full bg-gray-100 dark:bg-gray-700 overflow-hidden">
+<div class="h-full rounded-full bg-orange-500" style="width: 62%"></div>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-sm">
+<span class="font-medium text-gray-700 dark:text-gray-300">Variation</span>
+<span class="font-mono text-xs text-gray-500">5.5/10</span>
+</div>
+<div class="h-2 w-full rounded-full bg-gray-100 dark:bg-gray-700 overflow-hidden">
+<div class="h-full rounded-full bg-orange-500" style="width: 55%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Fielding Card -->
+<div class="bg-white dark:bg-surface-dark rounded-xl p-5 shadow-soft border border-gray-100 dark:border-gray-800">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-3">
+<div class="flex h-10 w-10 items-center justify-center rounded-lg bg-teal-50 text-teal-700 dark:bg-teal-900/20 dark:text-teal-400">
+<span class="material-symbols-outlined">directions_run</span>
+</div>
+<div>
+<h3 class="font-bold text-gray-900 dark:text-white leading-tight">Fielding</h3>
+<p class="text-xs text-gray-500 dark:text-gray-400">Assessment pending</p>
+</div>
+</div>
+<span class="text-2xl font-mono font-bold text-teal-700 dark:text-teal-400">9.0</span>
+</div>
+<div class="space-y-4">
+<div class="space-y-1.5">
+<div class="flex justify-between text-sm">
+<span class="font-medium text-gray-700 dark:text-gray-300">Reflexes</span>
+<span class="font-mono text-xs text-gray-500">9.0/10</span>
+</div>
+<div class="h-2 w-full rounded-full bg-gray-100 dark:bg-gray-700 overflow-hidden">
+<div class="h-full rounded-full bg-teal-600" style="width: 90%"></div>
+</div>
+</div>
+<div class="space-y-1.5">
+<div class="flex justify-between text-sm">
+<span class="font-medium text-gray-700 dark:text-gray-300">Throwing</span>
+<span class="font-mono text-xs text-gray-500">8.0/10</span>
+</div>
+<div class="h-2 w-full rounded-full bg-gray-100 dark:bg-gray-700 overflow-hidden">
+<div class="h-full rounded-full bg-teal-600" style="width: 80%"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="h-8"></div>
+</main>
+<!-- Floating Action Footer -->
+<footer class="fixed bottom-0 left-0 w-full z-50 bg-white dark:bg-surface-dark border-t border-gray-200 dark:border-gray-800 p-4 pb-8 safe-area-pb">
+<div class="flex gap-4 max-w-md mx-auto">
+<button class="flex-1 h-12 flex items-center justify-center gap-2 rounded-xl border-2 border-accent-gold text-accent-gold-darker font-bold hover:bg-accent-gold/10 transition-colors">
+<span class="material-symbols-outlined text-[#b08d1e] dark:text-[#D4AF37]" style="font-size: 20px;">mail</span>
+<span class="text-[#b08d1e] dark:text-[#D4AF37]">Email</span>
+</button>
+<button class="flex-1 h-12 flex items-center justify-center gap-2 rounded-xl bg-primary hover:bg-primary-light text-white font-bold shadow-lg shadow-primary/30 transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined" style="font-size: 20px;">edit</span>
+                    Edit Profile
+                </button>
+</div>
+</footer>
+</div>
+</body></html>

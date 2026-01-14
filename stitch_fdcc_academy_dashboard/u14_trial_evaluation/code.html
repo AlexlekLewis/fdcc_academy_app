@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>U14 Trial Evaluation</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#7a1f3d",
+                        "background-light": "#ffffff",
+                        "background-dark": "#231a1c",
+                        "warm-cream": "#fdf5e6", // Added based on specific design request
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-warm-cream dark:bg-background-dark font-display text-[#2d2d2d] antialiased">
+<!-- Main Container -->
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<!-- Sticky Header -->
+<div class="sticky top-0 z-50 flex items-center justify-between bg-warm-cream/95 px-4 py-3 backdrop-blur-sm dark:bg-background-dark/95 border-b border-primary/10">
+<button class="flex size-10 items-center justify-center rounded-full text-primary transition-colors hover:bg-primary/10 active:bg-primary/20">
+<span class="material-symbols-outlined text-3xl">chevron_left</span>
+</button>
+<h1 class="flex-1 text-center text-lg font-bold tracking-tight text-primary dark:text-white">U14 Trial Evaluation</h1>
+<div class="size-10"></div> <!-- Spacer for optical centering -->
+</div>
+<!-- Progress Bar -->
+<div class="flex flex-col gap-2 px-6 pt-4">
+<div class="flex justify-between items-baseline">
+<p class="text-sm font-bold text-primary dark:text-white">Player 12 <span class="text-gray-500 font-normal">of 24</span></p>
+<p class="text-xs font-medium text-gray-500">50% Complete</p>
+</div>
+<div class="h-2.5 w-full overflow-hidden rounded-full bg-white shadow-sm dark:bg-gray-800">
+<div class="h-full rounded-full bg-primary transition-all duration-500" style="width: 50%;"></div>
+</div>
+</div>
+<!-- Profile Header -->
+<div class="mt-6 flex flex-col items-center gap-4 px-4">
+<div class="relative group">
+<!-- Avatar with ring -->
+<div class="relative size-28 overflow-hidden rounded-full border-4 border-white shadow-md dark:border-gray-700">
+<img alt="Portrait of Harry T, young cricket player looking focused" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLDPBCVZGP2f3km1lKtRcBdko4Bnf_oKXX_UD2TeTMPM9ZXmeqTFbVfKpN2h6KJgg7aQqFQatu34XqzOnf82QhM1nbCvZw3BZhggSzpp_H2bt3uhxo9XLH2csQX-yyybbd5Gmh_aXgxr5H0TE5JXePQDz56fPxct6MBGZCamUCQR8wqupclXFFJJtJ9lCU4WlwV0hNYrADkoPa_AV0IjyvfHlRoOHH53W9kqx6P2dIeCdyGfibXQhy86xqnJ7XUphfzjS5WLXJi6I"/>
+</div>
+<!-- ID Badge -->
+<div class="absolute -bottom-2 right-1 flex size-8 items-center justify-center rounded-full bg-primary text-xs font-bold text-white shadow-sm border-2 border-warm-cream dark:border-background-dark">
+                    42
+                </div>
+</div>
+<div class="text-center">
+<h2 class="text-2xl font-bold leading-tight text-gray-900 dark:text-white">Harry Thompson</h2>
+<div class="mt-1 flex items-center justify-center gap-2">
+<span class="rounded-full bg-white px-3 py-1 text-xs font-semibold uppercase tracking-wide text-primary shadow-sm dark:bg-gray-800 dark:text-gray-300">Right-Hand Bat</span>
+<span class="rounded-full bg-white px-3 py-1 text-xs font-semibold uppercase tracking-wide text-primary shadow-sm dark:bg-gray-800 dark:text-gray-300">Spin</span>
+</div>
+</div>
+</div>
+<!-- Evaluation Form -->
+<div class="mt-8 flex flex-col gap-6 px-4">
+<!-- Technique Rating -->
+<div class="flex flex-col gap-3 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-800">
+<div class="flex items-center justify-between">
+<h3 class="text-sm font-bold uppercase tracking-wider text-primary dark:text-gray-300">Technique</h3>
+<span class="material-symbols-outlined text-gray-400" style="font-size: 20px;">sports_cricket</span>
+</div>
+<div class="flex w-full justify-between gap-2">
+<!-- Rating Buttons: Distinct touch targets -->
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input class="peer sr-only" name="technique" type="radio" value="1"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">1</div>
+</label>
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input class="peer sr-only" name="technique" type="radio" value="2"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">2</div>
+</label>
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input checked="" class="peer sr-only" name="technique" type="radio" value="3"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">3</div>
+</label>
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input class="peer sr-only" name="technique" type="radio" value="4"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">4</div>
+</label>
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input class="peer sr-only" name="technique" type="radio" value="5"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">5</div>
+</label>
+</div>
+</div>
+<!-- Power Rating -->
+<div class="flex flex-col gap-3 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-800">
+<div class="flex items-center justify-between">
+<h3 class="text-sm font-bold uppercase tracking-wider text-primary dark:text-gray-300">Power</h3>
+<span class="material-symbols-outlined text-gray-400" style="font-size: 20px;">bolt</span>
+</div>
+<div class="flex w-full justify-between gap-2">
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input class="peer sr-only" name="power" type="radio" value="1"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">1</div>
+</label>
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input class="peer sr-only" name="power" type="radio" value="2"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">2</div>
+</label>
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input class="peer sr-only" name="power" type="radio" value="3"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">3</div>
+</label>
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input checked="" class="peer sr-only" name="power" type="radio" value="4"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">4</div>
+</label>
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input class="peer sr-only" name="power" type="radio" value="5"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">5</div>
+</label>
+</div>
+</div>
+<!-- Attitude Rating -->
+<div class="flex flex-col gap-3 rounded-xl bg-white p-5 shadow-sm dark:bg-gray-800">
+<div class="flex items-center justify-between">
+<h3 class="text-sm font-bold uppercase tracking-wider text-primary dark:text-gray-300">Attitude</h3>
+<span class="material-symbols-outlined text-gray-400" style="font-size: 20px;">psychology</span>
+</div>
+<div class="flex w-full justify-between gap-2">
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input class="peer sr-only" name="attitude" type="radio" value="1"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">1</div>
+</label>
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input class="peer sr-only" name="attitude" type="radio" value="2"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">2</div>
+</label>
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input class="peer sr-only" name="attitude" type="radio" value="3"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">3</div>
+</label>
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input class="peer sr-only" name="attitude" type="radio" value="4"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">4</div>
+</label>
+<label class="group flex flex-1 cursor-pointer flex-col items-center gap-1">
+<input checked="" class="peer sr-only" name="attitude" type="radio" value="5"/>
+<div class="flex h-12 w-full items-center justify-center rounded-lg border border-gray-200 bg-gray-50 text-lg font-bold text-gray-400 transition-all peer-checked:border-primary peer-checked:bg-primary peer-checked:text-white peer-checked:shadow-md dark:border-gray-600 dark:bg-gray-700">5</div>
+</label>
+</div>
+</div>
+<!-- Comments Area -->
+<div class="rounded-xl bg-white p-5 shadow-sm dark:bg-gray-800">
+<div class="flex items-center justify-between mb-3">
+<h3 class="text-sm font-bold uppercase tracking-wider text-primary dark:text-gray-300">Notes</h3>
+<div class="flex items-center gap-1 text-xs font-medium text-primary/60">
+<span class="material-symbols-outlined" style="font-size: 16px;">mic</span>
+                        Tap to dictate
+                    </div>
+</div>
+<div class="relative">
+<textarea class="w-full rounded-lg border border-gray-200 bg-gray-50 p-3 text-base text-gray-900 placeholder:text-gray-400 focus:border-primary focus:ring-1 focus:ring-primary dark:border-gray-600 dark:bg-gray-700 dark:text-white dark:placeholder:text-gray-500" placeholder="e.g. Strong drive, needs work on foot placement..." rows="3"></textarea>
+</div>
+</div>
+</div>
+<!-- Bottom Spacer -->
+<div class="h-8"></div>
+</div>
+<!-- Fixed Footer Action -->
+<div class="fixed bottom-0 left-0 z-40 w-full bg-white/90 p-4 pb-8 backdrop-blur-md dark:bg-gray-900/90 border-t border-gray-200 dark:border-gray-800">
+<button class="flex w-full items-center justify-center gap-2 rounded-xl bg-primary py-4 text-center text-lg font-bold text-white shadow-lg transition-transform active:scale-[0.98] hover:bg-primary/90">
+<span class="material-symbols-outlined">check_circle</span>
+            Save Evaluation
+        </button>
+</div>
+</body></html>
